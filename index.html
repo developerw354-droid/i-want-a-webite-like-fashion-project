@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>ModaCraft — Modern Fashion Preview</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    /* Small custom tweaks */
+    .glass {
+      background: linear-gradient(135deg, rgba(255,255,255,0.7), rgba(255,255,255,0.55));
+      backdrop-filter: blur(6px);
+    }
+  </style>
+</head>
+<body class="bg-gradient-to-b from-gray-100 via-white to-gray-100 antialiased">
+<section class="max-w-5xl mx-auto my-16 bg-white rounded-2xl shadow-xl overflow-hidden grid grid-cols-1 md:grid-cols-2">
+  <!-- Left: Content -->
+  <div class="p-8 md:p-12 flex flex-col justify-center gap-6">
+    <div class="flex items-center gap-3">
+      <span class="inline-block px-3 py-1 text-sm font-semibold rounded-full bg-pink-50 text-pink-600">New Season</span>
+      <span class="text-xs text-gray-400">Curated drop • Limited pieces</span>
+    </div>
+
+    <h1 class="text-3xl md:text-4xl font-extrabold leading-tight text-gray-900">
+      Crafted Elegance — Contemporary Fashion for Everyday Statements
+    </h1>
+
+    <p class="text-gray-600 max-w-xl">
+      Discover timeless silhouettes and modern textures. Our capsule collection blends premium tailoring with sustainable fabrics — refined looks that move with you from day to night.
+    </p>
+
+    <div class="flex flex-wrap gap-3">
+      <a href="#" class="inline-flex items-center gap-2 px-5 py-3 bg-pink-600 hover:bg-pink-700 text-white rounded-lg shadow">
+        Shop the Collection
+        <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/>
+        </svg>
+      </a>
+      <a href="#" class="inline-flex items-center gap-2 px-5 py-3 border border-gray-200 rounded-lg text-gray-700 hover:bg-gray-50">
+        View Lookbook
+        <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4 text-gray-500" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 10l4.553-2.276A2 2 0 0122 9.618v4.764a2 2 0 01-2.447 1.894L15 14M4 6v12a2 2 0 002 2h8"/>
+        </svg>
+      </a>
+    </div>
+
+    <div class="mt-2 flex items-center gap-4">
+      <div class="flex items-center gap-3">
+        <img src="https://images.unsplash.com/photo-1520975911253-0a0f7d6b7b42?q=80&w=64&auto=format&fit=crop&ixlib=rb-4.0.3&s=9f2c9d6b7e0a2ab9d7f0f7d3b3c5a1a6" alt="customer" class="w-10 h-10 rounded-full object-cover border">
+        <div class="text-sm">
+          <div class="font-semibold text-gray-800">4.9 • 2.3k Reviews</div>
+          <div class="text-xs text-gray-500">Trusted worldwide</div>
+        </div>
+      </div>
+
+      <div class="h-8 border-l border-gray-200"></div>
+
+      <div class="text-sm text-gray-600">
+        <div class="font-medium">Free shipping</div>
+        <div class="text-xs">On orders over $75 • Easy returns</div>
+      </div>
+    </div>
+
+    <form class="mt-4 flex gap-2 max-w-md" onsubmit="event.preventDefault()">
+      <label for="email" class="sr-only">Email</label>
+      <input id="email" type="email" placeholder="Enter your email for early access" required class="flex-1 px-4 py-3 rounded-lg border border-gray-200 focus:outline-none focus:ring-2 focus:ring-pink-100">
+      <button type="submit" class="px-4 py-3 bg-gray-900 text-white rounded-lg hover:bg-gray-800">Get Early Access</button>
+    </form>
+
+    <p class="text-xs text-gray-400 mt-3">Join our list — exclusive previews, priority restocks, and weekly style tips.</p>
+  </div>
+
+  <!-- Right: Visual Preview -->
+  <div class="relative bg-gradient-to-br from-pink-50 to-white flex items-center justify-center p-6">
+    <div class="w-full max-w-md transform -rotate-3">
+      <div class="relative rounded-2xl overflow-hidden shadow-2xl">
+        <img src="https://images.unsplash.com/photo-1521334884684-d80222895322?q=80&w=900&auto=format&fit=crop&ixlib=rb-4.0.3&s=1a2b3c4d5e6f7890aabbccddeeff0011" alt="fashion preview" class="w-full h-80 object-cover">
+        <div class="absolute bottom-0 left-0 right-0 glass p-4 flex items-center justify-between">
+          <div>
+            <div class="text-sm text-gray-600">The Harper Coat</div>
+            <div class="text-md font-semibold text-gray-900">$229</div>
+          </div>
+          <div class="flex items-center gap-2">
+            <button class="px-3 py-2 bg-white text-sm rounded-md border border-gray-200 hover:bg-gray-50">View</button>
+            <button class="px-3 py-2 bg-pink-600 text-white text-sm rounded-md hover:bg-pink-700">Add</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="mt-4 flex items-center justify-between gap-3 text-sm text-gray-500">
+        <div class="flex items-center gap-2">
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4 text-pink-600" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" />
+          </svg>
+          <span>Premium tailoring</span>
+        </div>
+        <div class="flex items-center gap-2">
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4 text-pink-600" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8c-1.657 0-3 .895-3 2v4c0 1.105 1.343 2 3 2s3-.895 3-2v-4c0-1.105-1.343-2-3-2z" />
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 10v6a2 2 0 01-2 2H7a2 2 0 01-2-2v-6" />
+          </svg>
+          <span>Sustainable fabrics</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+</body>
+</html>
